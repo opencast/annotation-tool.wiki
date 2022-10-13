@@ -29,5 +29,5 @@ On 2022-10-13 @dagraf wrote:
 
 > Could you also add our manuals (University of Bern)? Thx!
 >
-> [ILIAS 7.0 Anleitung - Videoannotation für Studierende_Opencast.pptx](https://github.com/opencast/annotation-tool/files/9775801/ILIAS.7.0.Anleitung.-.Videoannotation.fur.Studierende_Opencast.pptx)
-> [ILIAS 7.0 Anleitung - Videoannotation mit Opencast.pptx](https://github.com/opencast/annotation-tool/files/9775803/ILIAS.7.0.Anleitung.-.Videoannotation.mit.Opencast.pptx)
+> * [ILIAS 7.0 Anleitung - Videoannotation für Studierende_Opencast.pptx](https://github.com/opencast/annotation-tool/files/9775801/ILIAS.7.0.Anleitung.-.Videoannotation.fur.Studierende_Opencast.pptx)
+> * [ILIAS 7.0 Anleitung - Videoannotation mit Opencast.pptx](https://github.com/opencast/annotation-tool/files/9775803/ILIAS.7.0.Anleitung.-.Videoannotation.mit.Opencast.pptx)
