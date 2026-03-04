@@ -1,1 +1,1 @@
-Welcome to the annotation-tool wiki!
+Welcome to the Annotation Tool wiki!
