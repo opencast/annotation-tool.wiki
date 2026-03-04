@@ -1,0 +1,3 @@
+In order to raise the supported Opencast versions, you need to fiddle around with the `opencast.build.version` and `opencast.deploy.version` properties in the main `pom.xml`. The former determines what version of the necessary Opencast artifacts the build will depend on for compilation, and the latter determines the version of the Opencast OSGi bundles our bundles will try to import packages from at runtime.
+
+Note that because in the past, the Opencast artifacts weren't always properly deployed to Maven Central, the GitHub Workflow we use to deploy **our** artifacts includes a step to optionally build Opencast from source. That version needs to be updated as well!
